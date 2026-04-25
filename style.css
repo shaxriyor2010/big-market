@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    padding: 40px 10%;
+    background-color: #fffdfa;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d5f79;
+    margin-left: 30px;
+}
+
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.rasm img {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.content h1 {
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 800;
+}
+
+.description p {
+    color: #5d5f79;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.read-more {
+    background-color: #f15e50;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    letter-spacing: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.new-section {
+    background-color: #00001a;
+    color: white;
+    padding: 30px 20px;
+}
+
+.new-section h2 {
+    color: #e9ab53;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.new-item h3 {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.new-item h3:hover { color: #e9ab53; }
+
+.new-item p {
+    color: #c5c6ce;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.new-item.border {
+    border-top: 1px solid #5d5f79;
+    border-bottom: 1px solid #5d5f79;
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Bottom Articles */
+.bottom-articles {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.article-card {
+    display: flex;
+    gap: 20px;
+}
+
+.article-card img {
+    width: 100px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.article-info span {
+    color: #c5c6ce;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.article-info h4 {
+    margin: 10px 0;
+    font-weight: 800;
+}
+
+.article-info p {
+    color: #5d5f79;
+    font-size: 14px;
+}
